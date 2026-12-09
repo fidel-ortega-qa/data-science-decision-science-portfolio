@@ -1,0 +1,46 @@
+{
+  "grocers_first_name": {
+    "cases": 10,
+    "tracked": 10,
+    "recorded": 0,
+    "missing": 10,
+    "pass": 0,
+    "fail": 0,
+    "blocked": 0,
+    "design_only": 0,
+    "recorded_share": 0.0
+  },
+  "registration_design": {
+    "cases": 35,
+    "tracked": 0,
+    "recorded": 0,
+    "missing": 0,
+    "pass": 0,
+    "fail": 0,
+    "blocked": 0,
+    "design_only": 35,
+    "recorded_share": null
+  },
+  "routes_address_design": {
+    "cases": 13,
+    "tracked": 0,
+    "recorded": 0,
+    "missing": 0,
+    "pass": 0,
+    "fail": 0,
+    "blocked": 0,
+    "design_only": 13,
+    "recorded_share": null
+  },
+  "urban_lunch_mobile": {
+    "cases": 133,
+    "tracked": 133,
+    "recorded": 127,
+    "missing": 6,
+    "pass": 127,
+    "fail": 0,
+    "blocked": 0,
+    "design_only": 0,
+    "recorded_share": 0.9549
+  }
+}

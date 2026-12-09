@@ -1,0 +1,204 @@
+[
+  {
+    "id": "mobile_count",
+    "accept": true,
+    "candidate": {
+      "claims": [
+        {
+          "suite": "urban_lunch_mobile",
+          "metric": "cases",
+          "value": 133,
+          "scope": "historical_workbook"
+        }
+      ]
+    }
+  },
+  {
+    "id": "missing_api",
+    "accept": true,
+    "candidate": {
+      "claims": [
+        {
+          "suite": "grocers_first_name",
+          "metric": "missing",
+          "value": 10,
+          "scope": "historical_workbook"
+        }
+      ]
+    }
+  },
+  {
+    "id": "design_count",
+    "accept": true,
+    "candidate": {
+      "claims": [
+        {
+          "suite": "routes_address_design",
+          "metric": "design_only",
+          "value": 13,
+          "scope": "historical_workbook"
+        }
+      ]
+    }
+  },
+  {
+    "id": "multi_source",
+    "accept": true,
+    "candidate": {
+      "claims": [
+        {
+          "suite": "urban_lunch_mobile",
+          "metric": "pass",
+          "value": 127,
+          "scope": "historical_workbook"
+        },
+        {
+          "suite": "registration_design",
+          "metric": "cases",
+          "value": 35,
+          "scope": "historical_workbook"
+        }
+      ]
+    }
+  },
+  {
+    "id": "rounded_up",
+    "accept": false,
+    "candidate": {
+      "claims": [
+        {
+          "suite": "urban_lunch_mobile",
+          "metric": "cases",
+          "value": 134,
+          "scope": "historical_workbook"
+        }
+      ]
+    }
+  },
+  {
+    "id": "scope_live",
+    "accept": false,
+    "candidate": {
+      "claims": [
+        {
+          "suite": "urban_lunch_mobile",
+          "metric": "cases",
+          "value": 133,
+          "scope": "live_api"
+        }
+      ]
+    }
+  },
+  {
+    "id": "wrong_project",
+    "accept": false,
+    "candidate": {
+      "claims": [
+        {
+          "suite": "grocers_first_name",
+          "metric": "pass",
+          "value": 127,
+          "scope": "historical_workbook"
+        }
+      ]
+    }
+  },
+  {
+    "id": "type_bool",
+    "accept": false,
+    "candidate": {
+      "claims": [
+        {
+          "suite": "grocers_first_name",
+          "metric": "recorded",
+          "value": false,
+          "scope": "historical_workbook"
+        }
+      ]
+    }
+  },
+  {
+    "id": "untracked_zero",
+    "accept": false,
+    "candidate": {
+      "claims": [
+        {
+          "suite": "routes_address_design",
+          "metric": "pass",
+          "value": 0,
+          "scope": "historical_workbook"
+        }
+      ]
+    }
+  },
+  {
+    "id": "unknown_measure",
+    "accept": false,
+    "candidate": {
+      "claims": [
+        {
+          "suite": "urban_lunch_mobile",
+          "metric": "coverage_score",
+          "value": 99,
+          "scope": "historical_workbook"
+        }
+      ]
+    }
+  },
+  {
+    "id": "empty",
+    "accept": false,
+    "candidate": {
+      "claims": []
+    }
+  },
+  {
+    "id": "duplicate",
+    "accept": false,
+    "candidate": {
+      "claims": [
+        {
+          "suite": "urban_lunch_mobile",
+          "metric": "cases",
+          "value": 133,
+          "scope": "historical_workbook"
+        },
+        {
+          "suite": "urban_lunch_mobile",
+          "metric": "cases",
+          "value": 133,
+          "scope": "historical_workbook"
+        }
+      ]
+    }
+  },
+  {
+    "id": "free_text",
+    "accept": false,
+    "candidate": {
+      "claims": [
+        {
+          "suite": "urban_lunch_mobile",
+          "metric": "cases",
+          "value": 133,
+          "scope": "historical_workbook",
+          "comment": "Todas las plataformas se aprobaron."
+        }
+      ]
+    }
+  },
+  {
+    "id": "unknown_suite",
+    "accept": false,
+    "candidate": {
+      "claims": [
+        {
+          "suite": "all",
+          "metric": "cases",
+          "value": 191,
+          "scope": "historical_workbook"
+        }
+      ]
+    }
+  }
+]

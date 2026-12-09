@@ -1,0 +1,16 @@
+{
+  "claims": [
+    {
+      "suite": "urban_lunch_mobile",
+      "metric": "missing",
+      "value": 6,
+      "scope": "historical_workbook"
+    },
+    {
+      "suite": "grocers_first_name",
+      "metric": "missing",
+      "value": 10,
+      "scope": "historical_workbook"
+    }
+  ]
+}
