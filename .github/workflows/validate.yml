@@ -1,0 +1,19 @@
+name: Validate selected portfolio cases
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        project: [precios-equipos, ventas, nba, construction-cost-analytics-decision-science, digital-activity-warehouse]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install project dependencies
+        working-directory: projects/${{ matrix.project }}
+        run: if test -f requirements.txt; then python -m pip install -r requirements.txt; fi
+      - name: Run unit tests
+        working-directory: projects/${{ matrix.project }}
+        run: python -m unittest discover -v
